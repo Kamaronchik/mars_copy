@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    height: 80px;
+    background: #fff;
+}
+
+.ll_container {
+    width: 1200px;
+    height: 80px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.language_changer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.language_changer img {
+    width: 26px;
+}
+
+.login_body {
+    height: 1225px;
+    background: url("img/mars_bg.png") center top / cover no-repeat;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-top: 80px;
+}
+
+.login_card {
+    width: 460px;
+    background: #fff;
+    border-radius: 22px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-left: 400px;
+    margin-top: 50px;
+}
+
+.brand {
+    width: 90px;
+}
+
+.login_card h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.tabs {
+    display: flex;
+    gap: 12px;
+}
+
+.tabs button {
+    width: 100px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #f3f3f3;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tabs .active {
+    background: #fff;
+    border-color: #ccc;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.login_card input[type="text"] {
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.login_card input[type="password"] {
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.login_card input::placeholder {
+    color: #999;
+}
+
+.login_btn {
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ffb599;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.login_btn:hover {
+    background: #ffa07a;
+}
+
+.register {
+    font-size: 14px;
+    text-align: center;
+    color: #444;
+}
+
+.register span {
+    color: #ff7a4f;
+    cursor: pointer;
+    font-weight: 500;
+}

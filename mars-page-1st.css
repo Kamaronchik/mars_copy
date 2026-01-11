@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+.header {
+    background: #fff;
+}
+
+.ll_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+}
+
+.top-logo {
+    width: 120px;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14px;
+}
+
+.subscribe {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #8f6bff, #4fd1c5);
+    color: #fff;
+    cursor: pointer;
+}
+
+.dashboard {
+    display: flex;
+}
+
+.sidebar {
+    width: 240px;
+    background: #ffffff;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.sidebar a:hover {
+    background: #f1f1f1;
+}
+
+.active {
+    background: #ff6b35;
+    color: #fff;
+}
+
+.main {
+    flex: 1;
+    padding: 24px 32px;
+}
+
+.map {
+    height: 600px;
+    border-radius: 18px;
+    background: url("img/pathi.png") center / cover no-repeat;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.card.big {
+    width: 65%;
+}
+
+.card.small {
+    width: 33%;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.small-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.small-card {
+    width: 48%;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 18px;
+}
+
+.small-card h4 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.small-card p {
+    font-size: 13px;
+    color: #6b7280;
+}
